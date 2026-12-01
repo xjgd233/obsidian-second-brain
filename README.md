@@ -48,4 +48,6 @@
 
 ## 文档参考
 
+[工程文档：架构、数据格式、故障恢复与验证](docs/architecture.md)
+
 [PixelMate 的界面预览与使用说明](https://github.com/xjgd233/PixelMate) · [Obsidian Tasks 的功能介绍与文档入口](https://github.com/obsidian-tasks-group/obsidian-tasks)

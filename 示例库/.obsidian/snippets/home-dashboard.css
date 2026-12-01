@@ -1,0 +1,321 @@
+/* Homepage only. Native Markdown callouts + Bases; mobile falls back to one column. */
+.markdown-preview-view.home-dashboard {
+  --file-line-width: 1120px;
+  --p-spacing: .7rem;
+  --heading-spacing: 1.5rem;
+  --home-accent: 125, 139, 201;
+  --home-border: var(--background-modifier-border);
+}
+.home-dashboard .inline-title,
+.markdown-preview-view.home-dashboard .metadata-container { display: none; }
+.home-dashboard .markdown-preview-sizer { max-width: 1120px; }
+.home-dashboard h2 { font-size: 1.16em; letter-spacing: .035em; margin-top: 1.8em; margin-bottom: .85em; }
+.home-dashboard a.internal-link { text-decoration: none; }
+.home-dashboard a.internal-link:hover { text-decoration: underline; }
+.home-dashboard .callout[data-callout="home-hero"] {
+  --callout-color: 125, 139, 201;
+  border: 1px solid rgba(125,139,201,.25);
+  border-radius: 22px;
+  padding: 28px 32px;
+  background: radial-gradient(ellipse at 100% 0%,rgba(158,132,195,.22),transparent 60%),linear-gradient(125deg,rgba(91,143,165,.18),rgba(131,132,181,.1));
+  box-shadow: 0 8px 28px rgba(0,0,0,.035);
+  margin-top: 4px;
+}
+.home-dashboard .callout[data-callout="home-hero"] .callout-icon { display: none; }
+.home-dashboard .callout[data-callout="home-hero"] .callout-title-inner { font-size: 1.9em; font-weight: 750; letter-spacing: .055em; color: var(--text-normal); }
+.home-dashboard .callout[data-callout="home-hero"] .callout-content { color: var(--text-muted); }
+.home-dashboard .callout[data-callout="home-hero"] strong { font-size: .8em; font-weight: 500; letter-spacing: .16em; }
+.home-dashboard .callout[data-callout="dashboard-grid"] { background: transparent; border: 0; padding: 0; margin: 0; box-shadow: none; overflow: visible; }
+.home-dashboard .callout[data-callout="dashboard-grid"] > .callout-title { display: none; }
+.home-dashboard .callout[data-callout="dashboard-grid"] > .callout-content { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,250px),1fr)); gap: 16px; overflow: visible; }
+.home-dashboard .callout[data-callout="dashboard-grid"] > .callout-content > .callout {
+  margin: 0; min-width: 0; padding: 20px 22px; border: 1px solid var(--home-border); border-radius: 16px;
+  background: var(--background-primary-alt); box-shadow: 0 3px 10px rgba(0,0,0,.025); transition: border-color .18s ease,box-shadow .18s ease;
+}
+.home-dashboard .callout[data-callout="dashboard-grid"] > .callout-content > .callout:hover { border-color: rgba(var(--home-accent),.65); box-shadow: 0 5px 18px rgba(0,0,0,.06); }
+.home-dashboard .callout[data-callout="dashboard-grid"] .callout-title { gap: 10px; font-size: 1.03em; }
+.home-dashboard .callout[data-callout="dashboard-grid"] .callout-content { font-size: .92em; line-height: 1.85; }
+.home-dashboard .callout[data-callout="dashboard-grid"] .callout-content p:last-child { margin-bottom: 0; }
+.home-dashboard .callout[data-callout="dashboard-grid"] .callout-content a { overflow-wrap: anywhere; }
+.home-dashboard .bases-embed { border: 1px solid var(--home-border); border-radius: 14px; overflow: hidden; }
+.home-dashboard .bases-view { font-size: .92em; }
+.home-dashboard > .markdown-preview-sizer > .el-p { color: var(--text-muted); }
+@media (max-width: 700px) {
+  .markdown-preview-view.home-dashboard { --file-margins: 18px; }
+  .home-dashboard .callout[data-callout="home-hero"] { padding: 23px 22px; border-radius: 17px; }
+  .home-dashboard .callout[data-callout="home-hero"] .callout-title-inner { font-size: 1.5em; }
+  .home-dashboard .callout[data-callout="dashboard-grid"] > .callout-content { grid-template-columns: minmax(0,1fr); gap: 12px; }
+  .home-dashboard .callout[data-callout="dashboard-grid"] > .callout-content > .callout { padding: 17px 18px; }
+  .home-dashboard h2 { font-size: 1.12em; }
+}
+@media (prefers-reduced-motion: reduce) { .home-dashboard .callout { transition: none !important; } }
+
+/* Theme adaptation: inherit Wasp (or the active theme) palette, homepage only. */
+.home-dashboard {
+  --home-accent: var(--interactive-accent-rgb, 125, 139, 201);
+  --home-border: color-mix(in srgb, var(--text-muted) 22%, transparent);
+}
+.home-dashboard .callout[data-callout="home-hero"] {
+  border-color: rgba(var(--home-accent), .28);
+  background: radial-gradient(ellipse at 100% 0%,rgba(var(--home-accent),.16),transparent 65%),linear-gradient(125deg,rgba(var(--home-accent),.10),var(--background-primary-alt));
+}
+.home-dashboard .callout[data-callout="dashboard-grid"] > .callout {
+  --callout-color: var(--home-accent);
+  background: color-mix(in srgb, var(--background-primary) 65%, var(--background-secondary));
+}
+.home-dashboard .callout[data-callout="dashboard-grid"] .callout-title {
+  color: var(--text-accent);
+}
+.home-dashboard .callout[data-callout="dashboard-grid"] .callout-icon { color: var(--text-accent); }
+.home-dashboard a.internal-link { color: var(--text-accent); }
+
+/* blobob homepage: pale blue palette; retain theme chrome and rounded surfaces. */
+.markdown-preview-view.home-dashboard {
+  --home-accent: 91, 160, 204;
+  --home-border: rgba(91,160,204,.22);
+  --text-accent: #397da8;
+  --link-color: #397da8;
+  --link-color-hover: #25648d;
+}
+.theme-dark .markdown-preview-view.home-dashboard {
+  --text-accent: #9acdeb;
+  --link-color: #9acdeb;
+  --link-color-hover: #c5e5f8;
+}
+.home-dashboard .callout[data-callout="home-hero"] {
+  --callout-color: 91,160,204;
+  background: linear-gradient(125deg,rgba(109,184,224,.18),rgba(166,213,238,.09));
+  border-color: rgba(91,160,204,.25);
+}
+.home-dashboard .callout[data-callout="home-hero"] > .callout-title,
+.home-dashboard .callout[data-callout="dashboard-grid"] > .callout-content > .callout > .callout-title {
+  padding: 0;
+  border-bottom: 0;
+}
+.home-dashboard .callout[data-callout="home-hero"] > .callout-content,
+.home-dashboard .callout[data-callout="dashboard-grid"] > .callout-content,
+.home-dashboard .callout[data-callout="dashboard-grid"] > .callout-content > .callout > .callout-content {
+  padding-inline: 0;
+}
+.home-dashboard .callout[data-callout="dashboard-grid"] > .callout-content > .callout {
+  --callout-color: 91,160,204;
+}
+.home-dashboard .callout[data-callout="dashboard-grid"] .callout-title,
+.home-dashboard .callout[data-callout="dashboard-grid"] .callout-icon,
+.home-dashboard .callout[data-callout="dashboard-grid"] .callout-icon svg {
+  color: var(--text-accent);
+}
+.home-dashboard a.internal-link {
+  color: var(--link-color);
+  background-color: rgba(109,184,224,.14);
+}
+.home-dashboard a.internal-link:hover {
+  color: var(--link-color-hover);
+  background-color: rgba(109,184,224,.23);
+}
+
+/* Plain blue homepage links: override blobob's highlighted link pills. */
+.markdown-preview-view.home-dashboard a.internal-link,
+.markdown-preview-view.home-dashboard a.internal-link:hover,
+.markdown-preview-view.home-dashboard a.internal-link:active {
+  background: transparent !important;
+  box-shadow: none;
+  padding: 0;
+  border-radius: 0;
+}
+.markdown-preview-view.home-dashboard a.internal-link:hover {
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+
+/* Bases renders some file links as non-anchor elements. */
+.home-dashboard .bases-embed .internal-link,
+.home-dashboard .bases-embed .internal-link:hover,
+.home-dashboard .bases-embed .internal-link:active {
+  background: transparent !important;
+  box-shadow: none !important;
+  padding-inline: 0 !important;
+  border-radius: 0 !important;
+  color: var(--link-color) !important;
+}
+.home-dashboard .bases-embed .internal-link:hover {
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+
+/* Homepage workbench layout, using the existing theme palette. */
+.home-dashboard .callout[data-callout="workbench-title"] {
+  margin: 0;
+  padding: 18px 22px;
+  border: 1px solid var(--home-border);
+  border-radius: 16px;
+  background: var(--background-primary-alt);
+}
+.home-dashboard .callout[data-callout="workbench-title"] > .callout-title {
+  padding: 0;
+  color: var(--text-normal);
+  font-size: clamp(1.35rem, 3vw, 1.75rem);
+}
+.home-dashboard .callout[data-callout="workbench-title"] > .callout-title .callout-icon {
+  display: none;
+}
+.home-dashboard .callout[data-callout="workbench-title"] > .callout-content {
+  padding: 0;
+}
+.home-dashboard .callout[data-callout="workbench-title"] p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem;
+  margin: .5rem 0 0;
+}
+.home-dashboard .callout[data-callout="dashboard-grid"][data-callout-metadata="workbench-today"] > .callout-content {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+}
+.home-dashboard .callout[data-callout="workbench-actions"] .callout-content > p + p {
+  border-top: 1px solid var(--home-border);
+  padding-top: .6rem;
+}
+.home-dashboard .callout[data-callout="workbench-courses"] .markdown-embed {
+  padding: 0;
+  margin: 0;
+  border: none;
+}
+@media (max-width: 700px) {
+  .home-dashboard .callout[data-callout="dashboard-grid"][data-callout-metadata="workbench-today"] > .callout-content {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.home-dashboard .callout[data-callout="workbench-courses"] .markdown-embed-title { display: none; }
+
+.home-dashboard .workbench-activity {
+  display: grid;
+  grid-template-columns: repeat(14, minmax(0, 1fr));
+  gap: 4px;
+  max-width: 380px;
+}
+.home-dashboard .workbench-day {
+  aspect-ratio: 1;
+  border-radius: 3px;
+  border: 1px solid var(--home-border);
+}
+.home-dashboard .workbench-day.is-recorded {
+  background: rgba(var(--home-accent), .75);
+}
+
+/* Blend Markdown transclusions into workbench cards under blobob. */
+.home-dashboard .inline-embed > .markdown-embed-content > :is(.markdown-preview-view, .markdown-source-view) {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  padding: 0 !important;
+}
+.home-dashboard .markdown-embed {
+  border: 0 !important;
+  margin: 0;
+  padding: 0;
+}
+.home-dashboard .markdown-embed .markdown-preview-sizer {
+  padding: 0 !important;
+}
+.home-dashboard .callout .markdown-embed-title,
+.home-dashboard .callout .markdown-embed .markdown-preview-sizer > .el-h2:first-child {
+  display: none;
+}
+
+/* Visual hierarchy for 开始这里. Other workbench pages keep their own styling. */
+.home-dashboard.xiaolian-home {
+  --xiaolian-ink: #30243b;
+  --xiaolian-muted: #635469;
+  --xiaolian-surface: #fffdfd;
+  --xiaolian-line: #e9dfe9;
+  --xiaolian-accent: #7a4274;
+  --xiaolian-soft: #f5eaf4;
+}
+.theme-dark .home-dashboard.xiaolian-home {
+  --xiaolian-ink: #f8eaf7;
+  --xiaolian-muted: #d3bcd1;
+  --xiaolian-surface: #27212c;
+  --xiaolian-line: #49384a;
+  --xiaolian-accent: #efaee2;
+  --xiaolian-soft: #3b293c;
+}
+.home-dashboard.xiaolian-home .callout[data-callout="workbench-title"] {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .25rem 1.5rem;
+  margin: 0 0 .9rem;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.home-dashboard.xiaolian-home .callout[data-callout="workbench-title"] > .callout-title {
+  color: var(--xiaolian-ink);
+  font-size: 1rem;
+  font-weight: 700;
+}
+.home-dashboard.xiaolian-home .callout[data-callout="workbench-title"] > .callout-content {
+  font-size: .82rem;
+}
+.home-dashboard.xiaolian-home .callout[data-callout="workbench-title"] p {
+  margin: 0;
+}
+.home-dashboard.xiaolian-home .callout[data-callout="dashboard-grid"] > .callout-content {
+  gap: .9rem;
+}
+.home-dashboard.xiaolian-home .callout[data-callout="dashboard-grid"] > .callout-content > .callout {
+  padding: 1rem 1.15rem;
+  margin: 0;
+  border: 1px solid var(--xiaolian-line);
+  border-radius: 16px;
+  background: var(--xiaolian-surface);
+  box-shadow: none;
+}
+.home-dashboard.xiaolian-home .callout[data-callout="dashboard-grid"][data-callout-metadata="workbench-today"] > .callout-content {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 21rem), 1fr));
+}
+.home-dashboard.xiaolian-home .callout[data-callout-metadata="workbench-today"],
+.home-dashboard.xiaolian-home :is([data-callout="workbench-courses"], [data-callout="workbench-actions"]) {
+  mix-blend-mode: normal;
+}
+.home-dashboard.xiaolian-home .callout[data-callout="dashboard-grid"][data-callout-metadata="workbench-today"] {
+  margin-block: 1rem;
+}
+.home-dashboard.xiaolian-home .callout[data-callout="workbench-actions"] .callout-content > p + p {
+  margin-top: .4rem;
+  padding-top: .4rem;
+  border-color: var(--xiaolian-line);
+}
+
+/* Softer surfaces below the overview, using the same light/dark palette. */
+.home-dashboard.xiaolian-home .callout[data-callout="dashboard-grid"]:not([data-callout-metadata="workbench-today"], [data-callout-metadata="overview-links"]) {
+  mix-blend-mode: normal;
+}
+.home-dashboard.xiaolian-home .callout[data-callout="dashboard-grid"]:not([data-callout-metadata="workbench-today"], [data-callout-metadata="overview-links"]) > .callout-content > .callout {
+  background: color-mix(in srgb, var(--xiaolian-surface) 58%, var(--background-primary));
+  mix-blend-mode: normal;
+}
+
+.home-dashboard.xiaolian-home .bases-embed {
+  --bases-table-border-color: color-mix(in srgb, var(--xiaolian-line) 70%, var(--background-primary));
+  border-color: var(--xiaolian-line);
+  border-radius: 16px;
+  background: color-mix(in srgb, var(--xiaolian-surface) 25%, var(--background-primary));
+}
+.home-dashboard.xiaolian-home .bases-embed .bases-header {
+  opacity: .85;
+}
+.home-dashboard.xiaolian-home .bases-embed .bases-header:is(:hover, :focus-within) {
+  opacity: 1;
+}
+
+/* Keep native detail links available until the overview processor renders. */
+.markdown-preview-view.xiaolian-home pre:has(> code.language-xiaolian-home-overview),
+.markdown-preview-view.xiaolian-home:has(.xiaolian-overview) .callout[data-callout-metadata="overview-links"] {
+  display: none;
+}

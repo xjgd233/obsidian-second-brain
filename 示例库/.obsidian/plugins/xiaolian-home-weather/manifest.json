@@ -1,0 +1,9 @@
+{
+  "id": "xiaolian-home-weather",
+  "name": "第二大脑工作台",
+  "version": "1.2.1",
+  "minAppVersion": "1.9.0",
+  "description": "首页问候、天气、时间进度、快速捕捉、待办、习惯打卡和每日金句。",
+  "author": "xiaolian",
+  "isDesktopOnly": false
+}

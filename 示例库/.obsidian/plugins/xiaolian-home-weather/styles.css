@@ -1,0 +1,407 @@
+.xiaolian-weather {
+  padding: 0.8rem 1rem;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-m);
+  background: var(--background-secondary);
+}
+
+.xiaolian-weather-header,
+.xiaolian-weather-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem 1rem;
+}
+
+.xiaolian-weather-row {
+  margin-top: 0.45rem;
+  font-size: var(--font-small);
+}
+
+.xiaolian-weather-muted {
+  color: var(--text-muted);
+  font-size: var(--font-small);
+}
+
+.xiaolian-time-progress {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(6rem, 1fr));
+  gap: 0.4rem 1rem;
+  margin-top: 0.75rem;
+}
+
+.xiaolian-time-progress-caption {
+  display: flex;
+  justify-content: space-between;
+  color: var(--text-muted);
+  font-size: var(--font-small);
+  font-variant-numeric: tabular-nums;
+}
+
+.xiaolian-time-progress progress {
+  display: block;
+  width: 100%;
+  height: 0.45rem;
+  margin-top: 0.25rem;
+  accent-color: var(--interactive-accent);
+}
+
+.xiaolian-capture-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.75rem;
+}
+
+.xiaolian-capture-actions > span {
+  color: var(--text-muted);
+  font-size: var(--font-small);
+  margin-right: 0.25rem;
+}
+
+.xiaolian-capture-form {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.xiaolian-capture-form textarea {
+  width: 100%;
+  resize: vertical;
+}
+
+.xiaolian-capture-form button {
+  justify-self: end;
+}
+
+.xiaolian-home-details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 0.75rem;
+}
+
+.xiaolian-home-details h3 {
+  margin: 0 0 0.55rem;
+}
+
+.xiaolian-home-details summary {
+  cursor: pointer;
+}
+
+.xiaolian-habit-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.6rem;
+  margin-block: 0.4rem;
+}
+
+.xiaolian-habit-row button[aria-pressed="true"] {
+  color: var(--text-on-accent);
+  background: var(--interactive-accent);
+}
+
+.xiaolian-home :is(.xiaolian-home-hero, .xiaolian-home-details) {
+  color: var(--xiaolian-ink, var(--text-normal));
+}
+
+.xiaolian-home .xiaolian-weather {
+  border: 1px solid var(--xiaolian-line);
+  border-radius: 16px;
+  padding: 1rem 1.15rem;
+  background: var(--xiaolian-surface);
+}
+
+.xiaolian-home .xiaolian-home-hero {
+  background: radial-gradient(ellipse at 85% 0%, #eadff9 0%, transparent 62%),
+    linear-gradient(125deg, #fff1e9, #f8edf5 62%, #f4effc);
+  border-color: #eadcec;
+  padding: clamp(1rem, 3.1vw, 2rem);
+}
+
+.theme-dark .xiaolian-home .xiaolian-home-hero {
+  background: radial-gradient(ellipse at 85% 0%, #48365d 0%, transparent 65%),
+    linear-gradient(125deg, #392833, #35283d 62%, #2a233a);
+  border-color: var(--xiaolian-line);
+}
+
+.xiaolian-home .xiaolian-weather-header {
+  align-items: start;
+  gap: .7rem 1.2rem;
+}
+
+.xiaolian-home .xiaolian-home-intro h2 {
+  margin: .25rem 0 0;
+  color: var(--xiaolian-ink);
+  font-size: clamp(1.55rem, 4vw, 2.6rem);
+  line-height: 1.18;
+  font-weight: 750;
+  letter-spacing: -.04em;
+}
+
+.xiaolian-home .xiaolian-weather-muted {
+  color: var(--xiaolian-muted);
+  font-size: .81rem;
+}
+
+.xiaolian-home .xiaolian-weather-row {
+  margin: 0;
+  flex-wrap: nowrap;
+  gap: .55rem;
+  padding: .15rem .15rem .15rem .65rem;
+  border: 1px solid var(--xiaolian-line);
+  border-radius: 9px;
+  background: var(--xiaolian-surface);
+  font-size: .75rem;
+  color: var(--xiaolian-muted);
+}
+
+.xiaolian-home .xiaolian-weather-row button {
+  padding: 0 .38rem;
+  height: 1.7rem;
+  min-width: 1.7rem;
+  background: transparent;
+  box-shadow: none;
+  color: var(--xiaolian-accent);
+}
+
+.xiaolian-home .xiaolian-time-progress {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 6rem), 1fr));
+  gap: .65rem;
+  margin-top: 1.15rem;
+}
+
+.xiaolian-home .xiaolian-time-progress > div {
+  min-width: 0;
+  border-radius: 10px;
+  padding: .55rem .65rem;
+  background: color-mix(in srgb, var(--xiaolian-surface) 73%, transparent);
+}
+
+.xiaolian-home .xiaolian-time-progress-caption {
+  color: var(--xiaolian-muted);
+  font-size: .78rem;
+}
+
+.xiaolian-home .xiaolian-time-progress-caption span:last-child {
+  font-weight: 700;
+  color: var(--xiaolian-accent);
+}
+
+.xiaolian-home .xiaolian-time-progress progress {
+  appearance: none;
+  -webkit-appearance: none;
+  border: 0;
+  height: .24rem;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.xiaolian-home .xiaolian-time-progress progress::-webkit-progress-bar {
+  background: var(--xiaolian-line);
+}
+
+.xiaolian-home .xiaolian-time-progress progress::-webkit-progress-value {
+  background: var(--xiaolian-accent);
+  border-radius: 8px;
+}
+
+.xiaolian-home .xiaolian-capture-actions {
+  margin-top: 1rem;
+  gap: .45rem;
+}
+
+.xiaolian-home :is(.xiaolian-capture-actions, .xiaolian-home-details) button {
+  height: auto;
+  min-height: 2rem;
+  padding: .32rem .72rem;
+  border: 1px solid var(--xiaolian-line);
+  border-radius: 8px;
+  color: var(--xiaolian-accent);
+  background: var(--xiaolian-surface);
+  box-shadow: none;
+  font-size: .81rem;
+}
+
+.xiaolian-home :is(.xiaolian-capture-actions, .xiaolian-home-details) button:hover,
+.xiaolian-home .xiaolian-habit-row button[aria-pressed="true"] {
+  background: var(--xiaolian-soft);
+}
+
+.xiaolian-home .xiaolian-home-details {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .9rem;
+}
+
+.xiaolian-home .xiaolian-home-details h3 {
+  margin: 0 0 .65rem;
+  color: var(--xiaolian-ink);
+  font-size: 1.03rem;
+  font-weight: 700;
+}
+
+.xiaolian-home .xiaolian-task-list details + details {
+  border-top: 1px solid var(--xiaolian-line);
+}
+
+.xiaolian-home .xiaolian-task-list summary {
+  display: flex;
+  align-items: center;
+  gap: .45rem;
+  padding-block: .45rem;
+  font-size: .86rem;
+  list-style: none;
+}
+
+.xiaolian-home .xiaolian-task-list summary::-webkit-details-marker { display: none; }
+.xiaolian-home .xiaolian-task-list summary::before { content: "›"; color: var(--xiaolian-accent); }
+.xiaolian-home .xiaolian-task-list details[open] > summary::before { transform: rotate(90deg); }
+
+.xiaolian-home .xiaolian-task-count {
+  margin-inline-start: auto;
+  padding: .05rem .42rem;
+  border-radius: 6px;
+  background: var(--xiaolian-soft);
+  color: var(--xiaolian-accent);
+  font-size: .76rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.xiaolian-home .xiaolian-task-list ul {
+  margin-block: .15rem .6rem;
+  padding-inline-start: 1.2rem;
+  overflow-wrap: anywhere;
+  font-size: .83rem;
+}
+
+.xiaolian-home :is(.xiaolian-task-empty, .xiaolian-habit-total) {
+  font-size: .79rem;
+  color: var(--xiaolian-muted);
+}
+
+.xiaolian-home .xiaolian-task-empty { margin: 0 0 .45rem .8rem; }
+
+.xiaolian-home .xiaolian-habit-row {
+  margin: 0;
+  padding: .38rem 0;
+  justify-content: space-between;
+}
+
+.xiaolian-home .xiaolian-habit-row + .xiaolian-habit-row {
+  border-top: 1px solid var(--xiaolian-line);
+}
+
+.xiaolian-home .xiaolian-habit-total { margin-bottom: .35rem; }
+
+.xiaolian-home .xiaolian-home-quote {
+  box-sizing: border-box;
+  min-height: 40px;
+  margin-block-start: 1rem;
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0 12px;
+  padding: 7px 12px;
+  border: 1px solid var(--xiaolian-line, var(--background-modifier-border));
+  border-radius: 16px;
+  background: var(--xiaolian-surface, var(--background-primary));
+}
+
+.xiaolian-home .xiaolian-quote-line {
+  flex: 1 1 15rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  font: 400 16px/1.5 var(--font-interface);
+  color: var(--xiaolian-ink, var(--text-normal));
+}
+
+.xiaolian-home .xiaolian-quote-source,
+.xiaolian-home button.xiaolian-quote-open {
+  font-size: 12px;
+  color: var(--xiaolian-muted, var(--text-muted));
+}
+
+.xiaolian-home button.xiaolian-quote-open {
+  height: auto;
+  margin: 0;
+  padding: 2px 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  line-height: 20px;
+  cursor: pointer;
+}
+
+.xiaolian-home button.xiaolian-quote-open:hover,
+.xiaolian-home button.xiaolian-quote-open:focus-visible {
+  color: var(--text-accent);
+  text-decoration: underline;
+}
+
+.xiaolian-home .markdown-preview-section { container-type: inline-size; }
+
+@container (max-width: 36rem) {
+  .xiaolian-home .xiaolian-home-details { grid-template-columns: minmax(0, 1fr); }
+}
+
+@container (max-width: 28rem) {
+  .xiaolian-home .xiaolian-time-progress { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+.xiaolian-overview {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: .75rem;
+}
+
+.xiaolian-home .xiaolian-overview-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .24rem;
+  width: 100%;
+  height: auto;
+  min-width: 0;
+  min-height: 7rem;
+  padding: .8rem .95rem;
+  text-align: left;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  color: var(--xiaolian-ink);
+  background: var(--xiaolian-surface);
+  border: 1px solid var(--xiaolian-line);
+  border-radius: 12px;
+  box-shadow: none;
+  cursor: pointer;
+}
+
+.xiaolian-home .xiaolian-overview-card:hover,
+.xiaolian-home .xiaolian-overview-card:focus-visible {
+  background: var(--xiaolian-soft);
+  border-color: var(--xiaolian-accent);
+}
+
+.xiaolian-overview-title, .xiaolian-overview-summary {
+  color: var(--xiaolian-muted);
+  font-size: .78rem;
+}
+
+.xiaolian-overview-metric {
+  font-size: 1.26rem;
+  line-height: 1.25;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.xiaolian-overview-action {
+  margin-top: auto;
+  padding-top: .3rem;
+  color: var(--xiaolian-accent);
+  font-size: .75rem;
+}
+
+@container (max-width: 34rem) {
+  .xiaolian-overview { grid-template-columns: minmax(0, 1fr); }
+}

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1056 302" width="1056" height="302" role="img">
+<title>Obsidian 第二大脑工作台</title>
+<rect x="1" y="1" width="1054" height="300" rx="22" fill="#101b2b" stroke="#304258"/>
+<g font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="42" y="60" font-size="30" font-weight="700" fill="#f4f8ff">Obsidian 第二大脑工作台</text>
+<text x="42" y="92" font-size="17" font-weight="400" fill="#becce0">公开示例库的功能结构图</text>
+<rect x="42" y="122" width="220" height="136" rx="14" fill="#1a2a40" stroke="#334964"/>
+<rect x="58" y="140" width="28" height="5" rx="2" fill="#c4b5fd"/>
+<text x="58" y="180" font-size="21" font-weight="700" fill="#f8fbff">打开首页</text>
+<text x="58" y="212" font-size="16" font-weight="400" fill="#d0deee">天气与时间进度</text>
+<text x="58" y="235" font-size="16" font-weight="400" fill="#d0deee">每日金句</text>
+<path d="M267 190 h18 m-6 -5 l6 5 -6 5" fill="none" stroke="#c4b5fd" stroke-width="2"/>
+<rect x="292" y="122" width="220" height="136" rx="14" fill="#1a2a40" stroke="#334964"/>
+<rect x="308" y="140" width="28" height="5" rx="2" fill="#c4b5fd"/>
+<text x="308" y="180" font-size="21" font-weight="700" fill="#f8fbff">快速捕捉</text>
+<text x="308" y="212" font-size="16" font-weight="400" fill="#d0deee">随手记录想法</text>
+<text x="308" y="235" font-size="16" font-weight="400" fill="#d0deee">写入收件箱</text>
+<path d="M517 190 h18 m-6 -5 l6 5 -6 5" fill="none" stroke="#c4b5fd" stroke-width="2"/>
+<rect x="542" y="122" width="220" height="136" rx="14" fill="#1a2a40" stroke="#334964"/>
+<rect x="558" y="140" width="28" height="5" rx="2" fill="#c4b5fd"/>
+<text x="558" y="180" font-size="21" font-weight="700" fill="#f8fbff">处理当前事项</text>
+<text x="558" y="212" font-size="16" font-weight="400" fill="#d0deee">查看本周待办</text>
+<text x="558" y="235" font-size="16" font-weight="400" fill="#d0deee">习惯写入当天日记</text>
+<path d="M767 190 h18 m-6 -5 l6 5 -6 5" fill="none" stroke="#c4b5fd" stroke-width="2"/>
+<rect x="792" y="122" width="220" height="136" rx="14" fill="#1a2a40" stroke="#334964"/>
+<rect x="808" y="140" width="28" height="5" rx="2" fill="#c4b5fd"/>
+<text x="808" y="180" font-size="21" font-weight="700" fill="#f8fbff">打开概览</text>
+<text x="808" y="212" font-size="16" font-weight="400" fill="#d0deee">查统计和链接摘要</text>
+<text x="808" y="235" font-size="16" font-weight="400" fill="#d0deee">查看示例运行状态</text>
+</g>
+</svg>

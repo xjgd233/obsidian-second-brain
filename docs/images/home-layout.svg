@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 570" width="1060" height="570" role="img">
+<title>Obsidian 第二大脑首页布局示意</title>
+<rect width="1060" height="570" rx="24" fill="#141321"/>
+<g font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#f2effa">
+<text x="42" y="53" font-size="28" font-weight="700">开始这里 · 第二大脑</text>
+<text x="1018" y="51" text-anchor="end" font-size="16" fill="#c7b9ed">示例库布局示意</text>
+<rect x="42" y="80" width="976" height="138" rx="16" fill="#242035" stroke="#463761"/>
+<text x="64" y="117" font-size="22" font-weight="700">欢迎回来</text>
+<text x="64" y="147" font-size="16" fill="#cdc1e4">天气 · 年 / 月 / 周 / 日进度</text>
+<text x="64" y="191" font-size="16">快速捕捉</text>
+<g fill="#463766"><rect x="153" y="167" width="96" height="34" rx="8"/><rect x="261" y="167" width="96" height="34" rx="8"/><rect x="369" y="167" width="96" height="34" rx="8"/></g>
+<g font-size="16"><text x="169" y="190">＋ 灵感</text><text x="277" y="190">＋ 待办</text><text x="385" y="190">＋ 草稿</text></g>
+<rect x="42" y="240" width="474" height="180" rx="16" fill="#242035" stroke="#463761"/>
+<rect x="544" y="240" width="474" height="180" rx="16" fill="#242035" stroke="#463761"/>
+<g font-size="22" font-weight="700"><text x="64" y="277">本周待办</text><text x="566" y="277">习惯打卡</text></g>
+<g font-size="16" fill="#ddd2f2"><text x="64" y="315">›  本周到期</text><text x="64" y="349">›  已逾期</text><text x="64" y="383">›  无明确截止 · 1 项</text><text x="566" y="315">阅读</text><text x="566" y="349">学习复盘</text><text x="566" y="383">运动</text></g>
+<text x="42" y="464" font-size="22" font-weight="700">知识库概览</text>
+<g fill="#302745"><rect x="42" y="483" width="308" height="51" rx="10"/><rect x="376" y="483" width="308" height="51" rx="10"/><rect x="710" y="483" width="308" height="51" rx="10"/></g>
+<g font-size="17"><text x="60" y="515">待办与收件箱 →</text><text x="394" y="515">知识库体检 →</text><text x="728" y="515">运行与额度 →</text></g>
+</g>
+</svg>

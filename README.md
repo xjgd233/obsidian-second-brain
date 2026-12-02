@@ -2,7 +2,23 @@
 
 打开 Obsidian，就能看到今天要处理什么、随手记下一个想法，再把阅读或运动打卡写回当天日记。这个仓库提供一套可直接打开的示例 Vault，包含中文首页、CSS、插件和示例笔记。
 
-![根据示例库绘制的工作台首页布局示意](docs/images/home-layout.svg)
+![在 Obsidian 中打开公开示例库后的工作台](docs/images/home-live.png)
+
+## 记一条待办，看它存在哪里
+
+在「开始这里」的快速捕捉区点 **＋ 待办**，输入「周五前交实验报告」，点 **保存到收件箱**。
+
+![在真实工作台里填写一条待办](docs/images/capture-live.png)
+
+打开 `00 收件箱/收件箱.md`，文件末尾会多出下面这段。这是本次示例库实际保存的内容。它先作为候选留在收件箱，确认后再录入待办卡。
+
+```markdown
+## 2026-12-02 19:17｜待办候选
+
+> 周五前交实验报告
+```
+
+[下载示例库 ZIP](https://github.com/xjgd233/obsidian-second-brain/archive/refs/heads/main.zip) · [在自己的 Obsidian 里打开](#五分钟试用)
 
 ## 首页能做什么
 
@@ -49,5 +65,3 @@
 ## 文档参考
 
 [工程文档：架构、数据格式、故障恢复与验证](docs/architecture.md)
-
-[PixelMate 的界面预览与使用说明](https://github.com/xjgd233/PixelMate) · [Obsidian Tasks 的功能介绍与文档入口](https://github.com/obsidian-tasks-group/obsidian-tasks)
